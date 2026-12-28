@@ -85,3 +85,20 @@ footer{border-top:1px solid #e4dfd2;background:#fffdf8;margin-top:56px;padding:2
 @media(max-width:850px){.demo-grid,.comparison{grid-template-columns:minmax(0,1fr)}.preview-wrap{position:static}}
 @media(max-width:640px){.wrap{width:calc(100% - 32px)}.headerinner{padding:12px 0;gap:10px}.logo{width:100%}.mainnav{width:100%;justify-content:space-between;gap:8px 12px}.languages{width:100%}.languages a{flex:1;text-align:center;padding:6px 4px}.hero{padding-top:36px}.two{grid-template-columns:minmax(0,1fr)}.card,.tool,.comparison>div{padding:18px}.preview-wrap{padding:10px}.preview{padding:22px 14px}main>section{margin-bottom:36px}}
 @media print{body>*{display:none!important}}
+
+/* Related sites */
+.cross-site{margin:48px 0 24px;padding:28px;background:#edf1e7;border:1px solid #d5dfcf;border-radius:16px;color:#29362f}
+.cross-site h2{margin-top:0;font-size:1.5rem}
+.cross-site ul{display:flex;flex-wrap:wrap;gap:10px 28px;padding:0;margin:16px 0 0;list-style:none}
+.cross-site li{margin:0}
+.cross-site a{color:#245d4b;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.cross-site{padding:20px;margin-top:32px}.cross-site ul{flex-direction:column}}
+
+.product-visual.puzzlefolio{background:#e9dfef;color:#513b65}
+.puzzle-actions{margin-top:18px}
+.puzzle-grid{display:grid;gap:3px;width:100%;max-width:440px;margin:24px auto}
+.puzzle-row{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:3px}
+.puzzle-row span{display:flex;align-items:center;justify-content:center;aspect-ratio:1;min-width:0;background:#f3f0f6;border:1px solid #e2dce9;border-radius:4px;font-size:clamp(14px,3.5vw,21px);font-weight:650;color:#30283b}
+.puzzle-row .puzzle-found{background:#d5e8c9;border-color:#315f3d;color:#173d24;text-decoration:underline;text-underline-offset:3px}
+.puzzle-list{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;list-style:none;padding:0;font-weight:650}
+button:disabled{opacity:.5;cursor:default}
